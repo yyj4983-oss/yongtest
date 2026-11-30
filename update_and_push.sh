@@ -73,14 +73,13 @@ echo "푸시 완료 → $BRANCH"
 echo "앱 주소: $SITE"
 
 if [ "$VERIFY" = 1 ]; then
-  WANT=$(python3 -c "import json;print(json.load(open('data.json'))['updatedAt'])")
-  echo "배포 확인 중… (updatedAt=$WANT)"
-  for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
-    GOT=$(curl -fsS "$SITE/data.json?t=$(date +%s)" 2>/dev/null \
-          | python3 -c "import json,sys;print(json.load(sys.stdin).get('updatedAt',''))" 2>/dev/null || true)
-    if [ "$GOT" = "$WANT" ]; then echo "확인 완료 — 배포된 data.json 이 새 값입니다."; exit 0; fi
+  WANT=$(grep -o 'name="build" content="[^"]*"' index.html | head -1 | sed 's/.*content="//;s/"//')
+  echo "배포 확인 중… (빌드 표식 $WANT)"
+  for i in $(seq 1 18); do
+    GOT=$(curl -fsS "$SITE?t=$(date +%s%N)" 2>/dev/null | grep -o 'name="build" content="[^"]*"' | head -1 | sed 's/.*content="//;s/"//' || true)
+    if [ "$GOT" = "$WANT" ]; then echo "확인 완료 — 배포된 화면이 이번 빌드입니다."; exit 0; fi
     sleep 10
   done
-  echo "아직 반영 전입니다(마지막 값: ${GOT:-없음}). GitHub Pages 빌드는 보통 1분 안에 끝납니다." >&2
+  echo "아직 반영 전입니다(배포된 표식: ${GOT:-없음}). GitHub Pages 빌드는 보통 1분 안에 끝납니다." >&2
   exit 1
 fi

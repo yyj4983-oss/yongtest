@@ -10,6 +10,7 @@ room.svg 나 data.json 을 고친 뒤에는 이 스크립트를 다시 돌린다
 from __future__ import annotations
 
 import json
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,9 +28,14 @@ def main() -> None:
     snapshot = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     html = html.replace("/*SNAPSHOT*/null/*END*/", snapshot)
 
+    # 배포 확인용 빌드 표식 — update_and_push.sh --verify 가 이 값을 배포 주소에서 찾는다
+    stamp = datetime.now(timezone(timedelta(hours=9))).strftime('%Y-%m-%dT%H:%M:%S+09:00')
+    html = html.replace('<meta charset="utf-8">',
+                        '<meta charset="utf-8">\n<meta name="build" content="' + stamp + '">', 1)
+
     out = ROOT / "index.html"
     out.write_text(html, encoding="utf-8")
-    print(f"index.html {len(html):,} bytes · 항목 {sum(len(s['items']) for s in data['sections'])}건")
+    print(f"build {stamp} · index.html {len(html):,} bytes · 항목 {sum(len(s['items']) for s in data['sections'])}건")
 
 
 if __name__ == "__main__":
