@@ -436,7 +436,17 @@ function renderChips () {
 }
 
 function goTo (id) {
-  const target = id === 'today' ? document.getElementById('today') : document.getElementById('sec-' + id.replace('sec-', ''));
+  const sid = id.replace('sec-', '');
+  let target = id === 'today' ? document.getElementById('today') : document.getElementById('sec-' + sid);
+  if (!target) {
+    // 지금 탭에 가려진 묶음이면, 그 묶음이 보이도록 탭을 먼저 바꾼다
+    const sec = (state.data.sections || []).find(s => s.id === sid);
+    if (!sec) return;
+    state.filter = sec.category;
+    renderTabs();
+    renderList();
+    target = document.getElementById('sec-' + sid);
+  }
   if (!target) return;
   target.scrollIntoView({ behavior: 'smooth', block: 'start' });
   target.classList.remove('flash');
