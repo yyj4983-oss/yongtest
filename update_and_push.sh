@@ -75,11 +75,19 @@ echo "앱 주소: $SITE"
 if [ "$VERIFY" = 1 ]; then
   WANT=$(grep -o 'name="build" content="[^"]*"' index.html | head -1 | sed 's/.*content="//;s/"//')
   echo "배포 확인 중… (빌드 표식 $WANT)"
-  for i in $(seq 1 18); do
+  retry=0
+  for i in $(seq 1 36); do
     GOT=$(curl -fsS "$SITE?t=$(date +%s%N)" 2>/dev/null | grep -o 'name="build" content="[^"]*"' | head -1 | sed 's/.*content="//;s/"//' || true)
     if [ "$GOT" = "$WANT" ]; then echo "확인 완료 — 배포된 화면이 이번 빌드입니다."; exit 0; fi
+    # GitHub Pages 가 간간이 'Page build failed'로 끝난다 → 빈 커밋으로 다시 빌드를 걸어 준다(최대 2회)
+    if [ $((i % 6)) -eq 0 ] && [ "$retry" -lt 2 ]; then
+      retry=$((retry+1))
+      echo "아직 반영 전입니다. 빌드를 다시 걸어 봅니다($retry/2)…"
+      git commit -q --allow-empty -m "빌드 재요청 $retry"
+      git push -q origin "$BRANCH"
+    fi
     sleep 10
   done
-  echo "아직 반영 전입니다(배포된 표식: ${GOT:-없음}). GitHub Pages 빌드는 보통 1분 안에 끝납니다." >&2
+  echo "아직 반영 전입니다(배포된 표식: ${GOT:-없음}). GitHub Pages 설정의 빌드 기록을 확인해야 합니다." >&2
   exit 1
 fi
