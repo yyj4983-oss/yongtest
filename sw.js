@@ -7,7 +7,7 @@
  *  - 아이콘·매니페스트는 캐시 우선(거의 안 바뀐다).
  *  - 네트워크가 끊기면 마지막으로 받아 둔 화면과 데이터를 보여 준다.
  */
-const VERSION = 'v1-2026-12-01';
+const VERSION = 'v1-2026-12-01b';
 const CACHE = 'hajeong-board-' + VERSION;
 const SCOPE = new URL('./', self.location).href;
 const DATA_URL = SCOPE + 'data.json';
