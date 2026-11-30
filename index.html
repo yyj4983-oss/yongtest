@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="2026-12-01T08:40:14+09:00">
+<meta name="build" content="2026-12-01T08:41:12+09:00">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>호정의 비서 보드</title>
 <meta name="description" content="호정이 매일 아침 정리하는 지니님의 영상·블로그·택배·공모전 상황판">
@@ -251,6 +251,7 @@ footer code{background:var(--card);border:1px solid var(--hair);border-radius:6p
 
   <footer>
     <p id="foot">—</p>
+    <p class="tiny">홈 화면에 깔기: 크롬 오른쪽 위 ⋮ → <b>홈 화면에 추가</b>.</p>
     <p class="tiny">이 보드는 <code>data.json</code> 한 파일만 고치면 다음에 열 때 바로 바뀝니다.</p>
   </footer>
 </div>
@@ -530,7 +531,11 @@ function renderAll () {
     renderList();
   });
 
-  if (state.data) renderAll();
+  if (state.data) {
+    renderAll();
+    const when = state.data.updatedLabel || state.data.updatedAt || '';
+    if (when) setSync('저장본 <b>' + when + '</b> 기준 · 최신 내용을 확인하는 중', true);
+  }
   bindRoom();
   load(false);
 
