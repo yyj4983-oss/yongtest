@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="2026-12-01T08:41:12+09:00">
+<meta name="build" content="2026-12-01T08:43:27+09:00">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>호정의 비서 보드</title>
 <meta name="description" content="호정이 매일 아침 정리하는 지니님의 영상·블로그·택배·공모전 상황판">
@@ -75,8 +75,9 @@ body.dark{
 }
 
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
 body{
+  overflow-x:clip;
   margin:0; background:var(--bg); color:var(--text);
   font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
   line-height:1.5; letter-spacing:-.01em;
@@ -88,7 +89,7 @@ body{
 /* ---------- 상단 ---------- */
 .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 10px}
 .who{display:flex;align-items:center;gap:9px;min-width:0}
-.who h1{font-size:19px;margin:0;font-weight:800;letter-spacing:-.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.who h1{text-wrap:balance;font-size:19px;margin:0;font-weight:800;letter-spacing:-.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dot{width:11px;height:11px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px color-mix(in srgb,var(--brand) 22%,transparent);flex:0 0 auto}
 .bar-actions{display:flex;gap:6px;flex:0 0 auto}
 .icon{
@@ -132,7 +133,7 @@ body.night .sky-deco{opacity:.2}
 /* ---------- 오늘 ---------- */
 .today{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow-1);padding:16px 16px 14px;margin-bottom:14px}
 .today-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
-.today-head h2{margin:0;font-size:15px;font-weight:800;letter-spacing:-.02em}
+.today-head h2{text-wrap:balance;margin:0;font-size:15px;font-weight:800;letter-spacing:-.02em}
 .today-head span{font-size:12.5px;color:var(--text-2)}
 .headline{margin:0 0 12px;font-size:14.5px;color:var(--text);line-height:1.55}
 .today-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
@@ -169,7 +170,7 @@ input[type="search"]:focus{outline:2px solid color-mix(in srgb,var(--brand) 55%,
 @keyframes flash{0%{box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 70%,transparent), var(--shadow-1)}100%{box-shadow:0 0 0 3px transparent,var(--shadow-1)}}
 .section-head{display:flex;align-items:center;gap:9px;margin-bottom:4px}
 .section-head .em{font-size:18px;line-height:1}
-.section-head h2{margin:0;font-size:16px;font-weight:800;letter-spacing:-.02em}
+.section-head h2{text-wrap:balance;margin:0;font-size:16px;font-weight:800;letter-spacing:-.02em}
 .section-head .sub{font-size:12px;color:var(--text-2);margin-left:auto;text-align:right}
 .prog{font-size:11.5px;color:var(--text-2);margin:0 0 6px 27px}
 .item{display:flex;gap:10px;padding:11px 2px;border-top:1px solid var(--hair);align-items:flex-start}
@@ -201,6 +202,7 @@ input[type="search"]:focus{outline:2px solid color-mix(in srgb,var(--brand) 55%,
 .links a:active{transform:scale(.97)}
 
 /* ---------- 빈 상태·하단 ---------- */
+.icon:disabled,.tab:disabled,.check:disabled,.chip:disabled{opacity:.5;cursor:default}
 .empty{background:var(--card);border-radius:var(--radius);padding:26px 18px;text-align:center;color:var(--text-2);font-size:14px;box-shadow:var(--shadow-1)}
 footer{margin:16px 4px 0;color:var(--text-2);font-size:12px}
 footer p{margin:3px 0}
@@ -237,8 +239,8 @@ footer code{background:var(--card);border:1px solid var(--hair);border-radius:6p
   </section>
 
   <section class="today" id="today" tabindex="-1">
-    <div class="today-head"><h2>오늘</h2><span id="date">—</span></div>
-    <p class="headline" id="headline">—</p>
+    <div class="today-head"><h2>오늘</h2><span id="date"></span></div>
+    <p class="headline" id="headline"></p>
     <div class="today-grid" id="today-grid"></div>
   </section>
 
@@ -250,7 +252,7 @@ footer code{background:var(--card);border:1px solid var(--hair);border-radius:6p
   <main id="list"></main>
 
   <footer>
-    <p id="foot">—</p>
+    <p id="foot"></p>
     <p class="tiny">홈 화면에 깔기: 크롬 오른쪽 위 ⋮ → <b>홈 화면에 추가</b>.</p>
     <p class="tiny">이 보드는 <code>data.json</code> 한 파일만 고치면 다음에 열 때 바로 바뀝니다.</p>
   </footer>
@@ -311,13 +313,13 @@ function renderToday (d) {
   const w = t.weather || {};
   const weather = el('div', 'mini');
   weather.innerHTML = '<div class="k">날씨 · ' + (t.place || '') + '</div>' +
-    '<div class="v temp"><b>' + (w.high ?? '—') + '°</b> <span class="lo">/ ' + (w.low ?? '—') + '°</span></div>' +
+    '<div class="v temp"><b>' + (w.high ?? '-') + '°</b> <span class="lo">/ ' + (w.low ?? '-') + '°</span></div>' +
     '<div class="s">' + [w.summary, w.dust].filter(Boolean).join(' · ') + '</div>';
   grid.append(weather);
 
   const shift = el('div', 'mini');
   shift.innerHTML = '<div class="k">근무</div>' +
-    '<div class="v">' + (t.shift?.label || '—') + '</div>' +
+    '<div class="v">' + (t.shift?.label || '-') + '</div>' +
     '<div class="s">' + (t.shift?.detail || '') + '</div>';
   grid.append(shift);
 
