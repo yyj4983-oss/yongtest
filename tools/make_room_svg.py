@@ -322,7 +322,7 @@ def _character(cx: float, feet: float) -> str:
     g.append('<ellipse cx="-14" cy="-2" rx="13" ry="8" fill="var(--char-foot)"/>')
     g.append('<ellipse cx="14" cy="-2" rx="13" ry="8" fill="var(--char-foot)"/>')
     # ㅎ 배지
-    g.append('<circle cx="0" cy="-34" r="16.5" fill="var(--paper)"/>')
+    g.append('<circle cx="0" cy="-34" r="16.5" fill="var(--char-face)"/>')
     g.append('<line x1="-5" y1="-41" x2="5" y2="-41" stroke="var(--char-accent)" stroke-width="2.8" stroke-linecap="round"/>')
     g.append('<line x1="-8" y1="-36" x2="8" y2="-36" stroke="var(--char-accent)" stroke-width="2.8" stroke-linecap="round"/>')
     g.append('<circle cx="0" cy="-28" r="4.6" fill="none" stroke="var(--char-accent)" stroke-width="2.2"/>')
