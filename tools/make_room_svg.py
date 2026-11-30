@@ -309,7 +309,7 @@ def build() -> str:
 
 def _character(cx: float, feet: float) -> str:
     """하늘색 ㅎ 캐릭터. cx, feet 는 바닥에 닿는 점."""
-    g = [f'<g class="char-anchor" transform="translate({cx:.1f},{feet:.1f})">', '<g class="char hot" id="hot-char" aria-label="호정과 인사하기"><title>호정 — 오늘 챙길 것 전부 보기</title>']
+    g = [f'<g class="char-anchor" transform="translate({cx:.1f},{feet:.1f})">', '<g class="char hot" id="hot-char" aria-label="호정과 인사하기"><title>호정, 오늘 챙길 것 전부 보기</title>']
     g.append('<ellipse cx="0" cy="2" rx="46" ry="14" fill="var(--shadow)" opacity=".55"/>')
     # 몸
     g.append('<path d="M-34 -66 q-6 40 4 62 q14 8 30 8 q16 0 30 -8 q10 -22 4 -62 q-16 -12 -34 -12 q-18 0 -34 12 z" '
