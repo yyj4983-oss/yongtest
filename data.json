@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T08:45:00+09:00",
-  "updatedLabel": "12월 1일 오전 8시 45분",
+  "updatedAt": "2026-12-02T07:45:00+09:00",
+  "updatedLabel": "12월 2일 오전 7시 45분",
   "today": {
-    "dateLabel": "12월 1일 화요일",
-    "headline": "오늘은 주간 근무 날입니다. 아침 3도, 낮에는 12도까지 올라갑니다.",
+    "dateLabel": "12월 2일 수요일",
+    "headline": "오늘은 당직 날입니다. 낮엔 흐리다 밤부터 비가 와서 우산을 챙기세요.",
     "shift": {
-      "label": "주간 근무",
-      "detail": "인천국제공항경찰단 안보팀"
+      "label": "당직",
+      "detail": "종일 당직 · 시각 지정 일정 없음"
     },
     "place": "도화동",
     "weather": {
-      "low": 3,
-      "high": 12,
-      "summary": "맑음",
-      "dust": "미세먼지 1시간 기준 나쁨",
-      "advice": "마스크를 챙기세요"
+      "low": 2,
+      "high": 14,
+      "summary": "흐림 · 밤 비 77%",
+      "dust": "미세먼지 좋음 (PM10 23 · PM2.5 12)",
+      "advice": "퇴근·이동 시 우산을 챙기세요"
     },
     "alert": {
       "when": "12/3(목) 08:00",
@@ -33,31 +33,31 @@
       "items": [
         {
           "id": "v1",
-          "title": "비르 타윌 롱폼",
-          "meta": "11/30 공개 · 16:9 · Minute Borders",
+          "title": "바를레 월경지 롱폼",
+          "meta": "12/01 공개 · 16:9 · Minute Borders",
           "status": "공개",
           "tone": "done",
           "links": [
             {
               "label": "영상 보기",
-              "href": "https://youtu.be/SvMvr7j8P6s"
+              "href": "https://youtu.be/YBa-SV4vrSg"
             }
           ]
         },
         {
           "id": "v2",
-          "title": "비르 타윌에서 뽑은 쇼츠 두 편",
-          "meta": "11/30 공개 · 9:16 · 파생 쇼츠",
+          "title": "바를레 파생 쇼츠 두 편",
+          "meta": "12/01 공개 · 9:16 · 채널 프로필·배너 적용 완료",
           "status": "공개",
           "tone": "done",
           "links": [
             {
               "label": "쇼츠 1",
-              "href": "https://youtu.be/i51xed6ph6o"
+              "href": "https://youtube.com/shorts/-qFzqbcUnGs"
             },
             {
               "label": "쇼츠 2",
-              "href": "https://youtu.be/ZA0EgXe92ew"
+              "href": "https://youtube.com/shorts/ZmKSV-AozEw"
             }
           ]
         },
@@ -74,26 +74,26 @@
       "id": "blog",
       "emoji": "✍️",
       "title": "블로그",
-      "subtitle": "용가뤼 · 매일 아침 두 편",
+      "subtitle": "용가뤼의 인천 나들이·생활정보 · 매일 두 편",
       "category": "work",
       "items": [
         {
           "id": "b1",
-          "title": "인천공항 왕가의 산책",
-          "meta": "오늘 1편 · 07:00 게시",
+          "title": "인천 송년음악회 전석 1만원",
+          "meta": "오늘 1편 · 인천·공항 나들이 카테고리 첫 게시",
           "status": "게시됨",
           "tone": "done",
           "links": [
             {
               "label": "글 읽기",
-              "href": "https://blog.naver.com/yyj4983/224499201928"
+              "href": "https://blog.naver.com/yyj4983/224500700065"
             }
           ]
         },
         {
           "id": "b2",
-          "title": "오늘 2편",
-          "meta": "12:30 예약 발행",
+          "title": "오늘 2편 (생활·세금·혜택)",
+          "meta": "12:30 예약 발행 준비 중",
           "status": "예약",
           "tone": "soon"
         }
@@ -123,7 +123,7 @@
         {
           "id": "l3",
           "title": "ElevenLabs 보너스 크레딧",
-          "meta": "회신을 기다리는 중입니다",
+          "meta": "43시간째 회신을 기다리는 중입니다",
           "status": "회신 대기",
           "tone": "wait"
         }
@@ -139,7 +139,7 @@
         {
           "id": "i1",
           "title": "경품 설문 자동 응모",
-          "meta": "매일 08:10 · 오늘 회차 진행 중",
+          "meta": "매일 08:10 자동 실행 예정",
           "status": "자동",
           "tone": "auto"
         },
@@ -147,7 +147,7 @@
           "id": "i2",
           "title": "2026 비 마이 에이전트",
           "meta": "12/04 빌더 오픈 · 제출은 12/11 15:00",
-          "status": "D-3",
+          "status": "D-2",
           "tone": "soon"
         },
         {
@@ -160,9 +160,9 @@
         {
           "id": "i4",
           "title": "노션 「AI 자료 창고」",
-          "meta": "186건 정리 상태",
-          "status": "유지",
-          "tone": "hold"
+          "meta": "188건 검수·보완 완료 (PT-059)",
+          "status": "완료",
+          "tone": "done"
         }
       ]
     }
