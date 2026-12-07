@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T07:52:00+09:00",
-  "updatedLabel": "12월 7일 오전 7시 52분",
+  "updatedAt": "2026-12-08T07:48:00+09:00",
+  "updatedLabel": "12월 8일 오전 7시 48분",
   "today": {
-    "dateLabel": "12월 7일 월요일",
-    "headline": "오늘은 일정이 비어 있으며, 인천·인천공항 모두 종일 비 예보(100%)가 있습니다.",
+    "dateLabel": "12월 8일 화요일",
+    "headline": "오늘은 딸 생일이며 08:00 주간 근무가 있습니다. 인천공항은 오후 3시까지 비 예보가 있습니다.",
     "shift": {
-      "label": "비번",
-      "detail": "오늘 일정 없음 · 12/8(화) 딸 생일(주 08:00) · 12/11(금) 비 마이 에이전트 마감"
+      "label": "주간",
+      "detail": "딸 생일(종일) · 주(08:00) · 내일 12/9 주간/야 · 12/10 당직 · 12/11 비 마이 에이전트 마감"
     },
     "place": "인천",
     "weather": {
-      "low": 7,
-      "high": 12,
-      "summary": "비 100% (이슬비 10℃)",
-      "dust": "좋음 (PM10 2.0 · PM2.5 1.0)",
-      "advice": "공항 7~11℃·체감 5℃(비 100%, 운서 미세먼지 미확인 · 특보 없음)"
+      "low": 6,
+      "high": 9,
+      "summary": "비 99% (이슬비 6℃, 16시 후 흐림)",
+      "dust": "청라 좋음 (PM10 11 · PM2.5 2)",
+      "advice": "공항 체감 0℃ · 운서 관측소 측정값 없음 · 기상특보 미확인"
     },
     "alert": {
-      "when": "11:50 전",
-      "text": "오늘 블로그 2편 패키지 전달 완료 (2편 12:30 예약은 11:50 전 저장 필요)",
-      "tone": "warn"
+      "when": "업로드 대기",
+      "text": "BitePals(@BitePalsOfficial) 개설 완료 · 완성 요리 쇼츠 4편 업로드 여부 결정 대기",
+      "tone": "info"
     }
   },
   "sections": [
@@ -28,32 +28,45 @@
       "id": "video",
       "emoji": "🎬",
       "title": "영상·쇼츠",
-      "subtitle": "Minute Borders · 하루 2편(08:30·20:00)",
+      "subtitle": "Minute Borders · BitePals · 맛의 계보",
       "category": "work",
       "items": [
         {
           "id": "v1",
-          "title": "12/6 쇼츠 2편 전체공개 완료",
-          "meta": "킨샤사·브라자빌(오전) · 칼리닌그라드(저녁) 공개 업로드 완료",
+          "title": "12/7 Minute Borders 2편 전체공개 완료",
+          "meta": "생마르탱(오전) · 레소토(저녁) 공개 업로드 완료",
           "status": "완료",
           "tone": "done",
           "links": [
             {
-              "label": "킨샤사",
-              "href": "https://youtube.com/shorts/seY-YKUGXpc"
+              "label": "생마르탱",
+              "href": "https://youtube.com/shorts/moiiJ3i3Fb8"
             },
             {
-              "label": "칼리닌그라드",
-              "href": "https://youtube.com/shorts/2wPMQXR3A-M"
+              "label": "레소토",
+              "href": "https://youtube.com/shorts/LfdeBXUA9Do"
             }
           ]
         },
         {
           "id": "v2",
-          "title": "오늘(12/7) 신규 스타일 2편 예정",
-          "meta": "08:30 신규 v2 · 20:00 신규 v2 제작 및 전체공개 예정",
+          "title": "오늘(12/8) Minute Borders 2편 예정",
+          "meta": "08:31 아랄해 · 20:00 브루나이의 두 조각 (야간 1차 출처 검증 완료)",
           "status": "예정",
           "tone": "auto"
+        },
+        {
+          "id": "v4",
+          "title": "BitePals 채널 개설 완료 · 쇼츠 4편 대기",
+          "meta": "떡볶이·삼겹살·딸기 수플레·마시멜로 핫초코 + 썸네일 4장 완성 · 오늘 라멘·초코 라바 케이크 프롬프트 발송",
+          "status": "업로드 대기",
+          "tone": "wait",
+          "links": [
+            {
+              "label": "BitePals",
+              "href": "https://www.youtube.com/@BitePalsOfficial"
+            }
+          ]
         },
         {
           "id": "v3",
@@ -68,15 +81,15 @@
       "id": "blog",
       "emoji": "✍️",
       "title": "블로그",
-      "subtitle": "용가뤼의 인천 나들이·생활정보 · 매일 두 편",
+      "subtitle": "쇼츠 집중 전환 · 매일 루틴 일시중지",
       "category": "work",
       "items": [
         {
           "id": "b1",
-          "title": "12/7 직접 발행 패키지 전달 완료 (PT-094)",
-          "meta": "원격 로그인 차단으로 인천공항 예약주차장·연말정산 2편 + 이미지 4장 전달 (12/4~5 4편도 보관 중)",
-          "status": "직접 발행",
-          "tone": "wait"
+          "title": "블로그 자동 발행 루틴 일시중지",
+          "meta": "12/7 지시로 매일 07:00 발행·예약 확인 루틴 중단 (12/4~7 미발행 6편 파일 보관)",
+          "status": "중단됨",
+          "tone": "hold"
         },
         {
           "id": "b2",
@@ -107,21 +120,21 @@
         {
           "id": "l3",
           "title": "ElevenLabs 보너스 크레딧",
-          "meta": "11/30 이후 7일째 무응답 (1시간마다 자동 감시 중)",
+          "meta": "11/30 이후 8일째 무응답 (1시간마다 자동 감시 중)",
           "status": "회신 대기",
           "tone": "wait"
         },
         {
           "id": "l5",
-          "title": "야간 노션 검수 완료 (PT-092)",
-          "meta": "AI 자료 창고 빈 제목 0행 · 12/7 블로그 2편 사전 검수 완료",
+          "title": "야간 노션 검수 완료 (PT-104)",
+          "meta": "AI 자료 창고 빈 제목 0행 · 보드 상태 불일치 5건 및 중복 6건은 직접 정리 대기",
           "status": "완료",
           "tone": "done"
         },
         {
           "id": "l6",
           "title": "Grok for Builders 신청 (PT-093)",
-          "meta": "오늘 새벽 신청서 제출 완료 · 결과 메일 대기",
+          "meta": "신청서 제출 완료 · 결과 메일 대기",
           "status": "심사 대기",
           "tone": "wait"
         }
@@ -137,15 +150,15 @@
         {
           "id": "i1",
           "title": "경품 설문 자동 응모",
-          "meta": "매일 08:10 자동 실행 (오늘부터 핫딜헌터 비로그인 건 포함 · 인천시 설문은 12/14 이연)",
+          "meta": "매일 08:10 자동 실행 (12/7 5건 완료 · 20일 연속 무실패)",
           "status": "자동",
           "tone": "auto"
         },
         {
           "id": "i3",
           "title": "2026 비 마이 에이전트",
-          "meta": "마감 12/11(금) 15:00 (D-4) · 빌더 오픈 확인 및 최종 제출 대기",
-          "status": "D-4",
+          "meta": "마감 12/11(금) 15:00 (D-3) · 최종 제출 대기",
+          "status": "D-3",
           "tone": "soon",
           "links": [
             {
@@ -153,13 +166,6 @@
               "href": "https://aifactory.space/ko/competitions/9323"
             }
           ]
-        },
-        {
-          "id": "i4",
-          "title": "구글 플로우 요리 쇼츠 테스트",
-          "meta": "떡볶이 10초×3컷 프롬프트 전달 완료 · 클립 수신 시 합치기 대기",
-          "status": "진행중",
-          "tone": "auto"
         }
       ]
     }
