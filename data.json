@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T07:50:00+09:00",
-  "updatedLabel": "12월 12일 오전 7시 50분",
+  "updatedAt": "2026-12-12T21:50:00+09:00",
+  "updatedLabel": "12월 12일 오후 9시 50분",
   "today": {
     "dateLabel": "12월 12일 토요일",
     "headline": "오늘은 일정 없이 비어 있습니다. 청라는 -1~5℃ 흐림 조금(강수 0% · 미세먼지 보통)입니다.",
@@ -50,15 +50,25 @@
         },
         {
           "id": "v2",
-          "title": "오늘(12/12) Minute Borders 2편 예정",
-          "meta": "08:30 벨기에 국경석(#9) · 20:00 이슬라 포르티오스(#10) 사전 검증 완료",
-          "status": "예정",
-          "tone": "auto"
+          "title": "12/12 Minute Borders 2편 전체공개 완료",
+          "meta": "벨기에 국경석(#9, PT-146 · 265회) · 이슬라 포르티요스(#10, PT-151) 공개 완료",
+          "status": "완료",
+          "tone": "done",
+          "links": [
+            {
+              "label": "벨기에",
+              "href": "https://youtube.com/shorts/On89MYrwh_E"
+            },
+            {
+              "label": "이슬라",
+              "href": "https://youtube.com/shorts/YBinEPms3ao"
+            }
+          ]
         },
         {
           "id": "v4",
-          "title": "BiteQuest 100 · 01~02편 공개 · 03~08편 예약",
-          "meta": "01~04편 과감한 썸네일 교체 완료 · 오늘 09:30 09화 제작 · 21:10 03편 후속(고급 기능 반영 확인)",
+          "title": "BiteQuest 100 · 01~03편 공개 · 04~09편 예약",
+          "meta": "고급 기능 해제 완료 · 01~03편 댓글 고정 & 01→02→03 관련 동영상 연결 완료 (PT-152)",
           "status": "진행 중",
           "tone": "done",
           "links": [
@@ -69,6 +79,10 @@
             {
               "label": "02편",
               "href": "https://youtube.com/shorts/2oEB1VyBqTg"
+            },
+            {
+              "label": "03편",
+              "href": "https://youtube.com/shorts/c_r7QRpNqt4"
             },
             {
               "label": "채널",
@@ -140,6 +154,13 @@
           "tone": "soon"
         },
         {
+          "id": "l7",
+          "title": "유료 구독 지출 한눈에",
+          "meta": "Claude Pro(월 3만원) · ChatGPT Plus(월 2.9만원) · ElevenLabs Starter(월 $6.60) · TVING(12/22 취소 예정)",
+          "status": "구독 현황",
+          "tone": "auto"
+        },
+        {
           "id": "l3",
           "title": "ElevenLabs 환불 대기 및 Starter 가동",
           "meta": "Creator $108.90 환불(12/18~24 입금 예상) · Starter 월 $6.60 정상 가동",
@@ -165,14 +186,21 @@
     {
       "id": "income",
       "emoji": "🎁",
-      "title": "경품·공모전·관심사",
-      "subtitle": "응모 · 공모전 · 투표",
+      "title": "수익·구독·경품",
+      "subtitle": "채널 성과 · 경품 응모 · 공모전",
       "category": "income",
       "items": [
         {
+          "id": "i4",
+          "title": "유튜브 채널 성과 한눈에",
+          "meta": "BiteQuest 100(48시간 4,205회 · 01편 3.8천 · 구독 8명) · Minute Borders(벨기에 265 · 포클랜드 285)",
+          "status": "성장 중",
+          "tone": "done"
+        },
+        {
           "id": "i1",
           "title": "경품 설문 자동 응모",
-          "meta": "매일 08:10 자동 실행 (12/11 5건 완료 · 24일 연속 무실패, PT-136)",
+          "meta": "매일 08:10 자동 실행 (12/12 2건 완료 · 25일 연속 무실패, PT-145)",
           "status": "자동",
           "tone": "auto"
         },
