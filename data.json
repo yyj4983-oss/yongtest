@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T07:48:00+09:00",
-  "updatedLabel": "12월 23일 오전 7시 48분",
+  "updatedAt": "2026-12-24T07:47:00+09:00",
+  "updatedLabel": "12월 24일 오전 7시 47분",
   "today": {
-    "dateLabel": "12월 23일 수요일",
-    "headline": "오늘 주간(08:00 주) 근무입니다. 도화동 3~8℃ 이슬비, 청라 3~9℃ 흐려요.",
+    "dateLabel": "12월 24일 목요일",
+    "headline": "오늘 야간(08:00 야) 근무입니다. 도화·청라 -1~6℃ 흐림, 초미세먼지 나쁨~매우나쁨이에요.",
     "shift": {
-      "label": "주",
-      "detail": "12/24 야 · 12/25 주간·심(겹침) · 12/26 당직 · 12/28 주 · 12/29 주간·야(겹침)"
+      "label": "야",
+      "detail": "12/25 주간·심(겹침) · 12/26 당직 · 12/28 주 · 12/29 주간·야(겹침) · 12/30 당직"
     },
     "place": "인천 도화·청라",
     "weather": {
-      "low": 3,
-      "high": 9,
-      "summary": "도화 이슬비(42%) · 청라 흐림(0%)",
-      "dust": "미세먼지 미확인(AirKorea 장애)",
-      "advice": "기상특보 미확인 · 12/25~26 한파(-9~-12℃) · 12/27~28 눈"
+      "low": -1,
+      "high": 6,
+      "summary": "도화·청라 흐림(강수 0%)",
+      "dust": "도화 PM2.5 71 나쁨 · 청라 77 매우나쁨",
+      "advice": "마스크 필수 · 내일(25일) 강풍·한파(-9℃) · 토(-12℃) · 일 눈(52%)"
     },
     "alert": {
-      "when": "오늘 12/23 · ChatGPT 청구 · 21:00 EP04·14편",
-      "text": "ChatGPT Plus ₩29,000 청구 개시일 · 신안군 공모전 18:00 마감 · #47·#48 쇼츠 · EP04·BiteQuest 14편 공개 예정",
+      "when": "오늘 12/24 · 미세먼지 매우나쁨 · #49·#50",
+      "text": "로또 수요일 자동구매 승인 대기 · ChatGPT Plus ₩29,000 첫 실청구 · #49 유라시아 내륙극·#50 가장 긴 직선 항해 예정",
       "tone": "soon"
     }
   },
@@ -33,31 +33,31 @@
       "items": [
         {
           "id": "v6",
-          "title": "12/22 Minute Borders #45·#46 공개 · 오늘 #47·#48 예정",
-          "meta": "#45 다뉴브강 · #46 키리바시 공개 완료 / 오늘 08:30 #47 쿤제랍 고개 · 20:00 #48 침보라소 예정(사전 검증 완료)",
+          "title": "12/23 Minute Borders #47·#48 공개 · 오늘 #49·#50 예정",
+          "meta": "#47 쿤제랍 고개 · #48 침보라소 공개 완료 / 오늘 08:30 #49 유라시아 내륙극 · 20:00 #50 가장 긴 직선 항해 예정(사전 검증 완료)",
           "status": "오늘 예정",
           "tone": "soon",
           "links": [
             {
-              "label": "다뉴브강",
-              "href": "https://youtube.com/shorts/aoweDm8U2e8"
+              "label": "쿤제랍",
+              "href": "https://youtube.com/shorts/AwoWEsITbfM"
             },
             {
-              "label": "키리바시",
-              "href": "https://youtube.com/shorts/NI9qrO-GQmw"
+              "label": "침보라소",
+              "href": "https://youtube.com/shorts/Qxw3cmXyFG8"
             }
           ]
         },
         {
           "id": "v8",
-          "title": "Sign Says No (@SignSaysNo) EP01~03 공개 · 오늘 21:00 EP04",
-          "meta": "EP03 공개·댓글고정 완료(PT-232) · 오늘 21:00 EP04 공개(21:05 댓글고정 예정)",
-          "status": "EP04 오늘",
-          "tone": "soon",
+          "title": "Sign Says No (@SignSaysNo) EP01~04 공개 완료",
+          "meta": "EP04 공개·댓글고정 완료(PT-238) · EP05 미예약",
+          "status": "공개 완료",
+          "tone": "done",
           "links": [
             {
-              "label": "EP03",
-              "href": "https://youtube.com/shorts/k-N2qP4njZI"
+              "label": "EP04",
+              "href": "https://youtube.com/shorts/_nLj7R5sUmc"
             },
             {
               "label": "채널",
@@ -67,18 +67,14 @@
         },
         {
           "id": "v4",
-          "title": "BiteQuest 100 · 오늘 21:00 14편 공개",
-          "meta": "01~11편 공개·댓글고정 완료 / 오늘 21:00 14편 공개(21:10 댓글고정·연결) · 제작 루틴 중단(12·13·15·16편 로컬 보관)",
-          "status": "14편 오늘",
-          "tone": "soon",
+          "title": "BiteQuest 100 · 14편 공개·댓글고정 완료",
+          "meta": "14편 공개·고정·11→14 관련동영상 연결 완료(PT-239) · 제작 루틴 중단(12·13·15·16편 로컬 보관)",
+          "status": "후속 완료",
+          "tone": "done",
           "links": [
             {
-              "label": "10편",
-              "href": "https://youtu.be/ykv65tL52MY"
-            },
-            {
-              "label": "11편",
-              "href": "https://youtube.com/shorts/u8m26o4_shY"
+              "label": "14편",
+              "href": "https://youtube.com/shorts/SRNAB4yjnwU"
             },
             {
               "label": "채널",
@@ -106,15 +102,15 @@
       "id": "blog",
       "emoji": "✍️",
       "title": "블로그 · 앱 스튜디오",
-      "subtitle": "미니앱 4종 · 단독 HTML · 블로그 중단",
+      "subtitle": "미니앱 5종 · 단독 HTML · 블로그 중단",
       "category": "work",
       "items": [
         {
           "id": "b3",
-          "title": "피클 미니앱 스튜디오 4종 & 단독 HTML",
-          "meta": "한 줄 발표(v7·단독 HTML 추출 완료)·소셜 트렌드(v4, 오늘 수집 중)·로또 6/45(v2)·Minute Borders 스튜디오 / 포켓모찌 MVP 전달",
-          "status": "가동 중",
-          "tone": "done"
+          "title": "피클 미니앱 스튜디오 5종 & 단독 HTML",
+          "meta": "한 줄 발표(v7)·소셜 트렌드(v4, 오늘 수집 중)·로또 6/45(수요일 자동구매 승인 대기)·프로젝트·대화 보드(5폴더·16건 갱신)·Minute Borders 스튜디오 / 포켓모찌 MVP",
+          "status": "승인 대기",
+          "tone": "soon"
         },
         {
           "id": "b1",
@@ -134,21 +130,21 @@
       "items": [
         {
           "id": "l5",
-          "title": "노션 AI 자료 창고 검수 (PT-233) · 새 클립 1건",
-          "meta": "야간에 Bob·SpannerCG 중복 2행 보완 / 05:51 새 클립 thecascadehub.com/cinematic/(빈 속성) 추가 · 중복 6쌍·인라인 표 77개 직접 정리 대기",
-          "status": "정리 대기",
-          "tone": "soon"
+          "title": "노션 AI 자료 창고 검수 (PT-240)",
+          "meta": "222행 중 빈 클립 1건(thecascadehub.com/cinematic/) 보완 → 필수 속성 빈 칸 0행 · 중복 6쌍·인라인 표 77개 직접 정리 대기",
+          "status": "검수 완료",
+          "tone": "done"
         },
         {
           "id": "l7",
           "title": "유료 구독 지출 한눈에",
-          "meta": "ChatGPT Plus(오늘 12/23 매월 ₩29,000 청구 개시) · TVING(12/22 취소 후 재청구 없음) · Claude Pro(월 ₩30,000, 12/19 갱신) · ElevenLabs Starter(월 $6.60)",
-          "status": "청구 개시",
+          "meta": "ChatGPT Plus(12/23 ₩29,000 실청구·유지/해지 결정 대기) · TVING(12/22 취소 후 재청구 없음) · Claude Pro(월 ₩30,000, 12/19 갱신) · ElevenLabs Starter(월 $6.60)",
+          "status": "결정 대기",
           "tone": "soon"
         },
         {
           "id": "l12",
-          "title": "Monid 공동창업자(Feiyou) 메일 (12/23 06:21)",
+          "title": "Monid 공동창업자(Feiyou) 메일 (12/23)",
           "meta": "2차 메일 도착 — 처음 써본 이유 30초 질문 · 답장 여부 결정 대기",
           "status": "답장 대기",
           "tone": "wait"
@@ -186,22 +182,22 @@
         {
           "id": "i4",
           "title": "유튜브 채널 성과 한눈에",
-          "meta": "Minute Borders 64편(#45·#46 공개) / BiteQuest 100 01~11편 공개·14편 오늘 21:00 / Sign Says No EP01~03 공개·EP04 오늘 21:00",
+          "meta": "Minute Borders 66편(#47·#48 공개) / BiteQuest 100 01~11·14편 공개 / Sign Says No EP01~04 공개",
           "status": "성장 중",
           "tone": "done"
         },
         {
           "id": "i1",
           "title": "경품 설문 자동 응모",
-          "meta": "매일 08:10 자동 실행(12/22 3건 제출, 35일 연속) · 오늘 08:10 회차 예정",
+          "meta": "매일 08:10 자동 실행(12/23 7건 제출, 36일 연속) · 오늘 08:10 회차 예정",
           "status": "자동 실행",
           "tone": "auto"
         },
         {
           "id": "i2",
-          "title": "직접 참여·마감 대기",
-          "meta": "신안군 1004섬 분재정원 공모전(오늘 18:00 마감·보류) · 오늘밤 서울은(12/31 마감) · 2028 G20 인천 유치 서명(발표 2027-01-08)",
-          "status": "오늘 마감",
+          "title": "직접 참여·연말 마감 대기",
+          "meta": "고향사랑기부제(12/31 연말 마감) · 오늘밤 서울은(12/31 마감) · 2028 G20 인천 유치 서명(발표 2027-01-08) · 신안군 공모전 12/23 18:00 마감 경과",
+          "status": "12/31 마감",
           "tone": "soon"
         },
         {
