@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:49:00+09:00",
-  "updatedLabel": "12월 28일 오전 7시 49분",
+  "updatedAt": "2026-12-29T07:48:00+09:00",
+  "updatedLabel": "12월 29일 오전 7시 48분",
   "today": {
-    "dateLabel": "12월 28일 월요일",
-    "headline": "주간(08:00~09:00) 근무 — 현재 -1~0℃, 오전부터 맑아지며 최고 3℃입니다.",
+    "dateLabel": "12월 29일 화요일",
+    "headline": "주간(종일) · 야(08:00~09:00) 겹침 확인 — 현재 -5℃, 맑고 최고 4℃입니다.",
     "shift": {
-      "label": "주 (08:00~09:00)",
+      "label": "주간 · 야 (겹침)",
       "detail": "12/29 주간·야(겹침) · 12/30 당직 · 01/02 주간·주(겹침) · 01/03 당직·야(겹침) · 01/04 심"
     },
     "place": "인천 도화·청라",
     "weather": {
-      "low": -3,
-      "high": 3,
-      "summary": "새벽 눈 지남→맑음 · 1h 대기질 좋음",
-      "dust": "PM10 25~29 · PM2.5 15 (1h 좋음·24h 보통)",
-      "advice": "12/31(목) 눈 89% · 01/01(금) 최저 -12℃ 강추위(풍속 24km/h)"
+      "low": -6,
+      "high": 4,
+      "summary": "맑음(강수 0%) · 대기질 좋음~보통",
+      "dust": "PM10 24~28 · PM2.5 15~17 (좋음~보통)",
+      "advice": "12/31(목) 진눈깨비(71~72%) · 01/01(금) 강풍 -11~-5℃ · 01/02·03 눈"
     },
     "alert": {
-      "when": "오늘 12/28 · #57·#58 · EP09 공개",
-      "text": "08:30 #57 메리 버드 랜드 · 20:00 #58 다리엔 갭 · Sign Says No EP09 21:00 공개",
+      "when": "오늘 07:13 Google 보안 알림",
+      "text": "Linux 새 기기 로그인 알림(어제 SM-S948N 포함 2건) — 본인 접속 여부 확인 필요",
       "tone": "soon"
     }
   },
@@ -33,31 +33,31 @@
       "items": [
         {
           "id": "v6",
-          "title": "12/27 Minute Borders #55·#56 공개 · 오늘 #57·#58 예정",
-          "meta": "#55 크라카토아 · #56 차고스 제도 공개 완료(74편) / 오늘 08:30 #57 메리 버드 랜드(극사영 벡터 판) · 20:00 #58 다리엔 갭",
-          "status": "오늘 예정",
+          "title": "Minute Borders 14편 음성 교체 완료 · 1일 1회 재개",
+          "meta": "과압축 14편(atempo 1.15) 전량 교체(PT-269~272) · 매일 08:30 1일 1회 · #58 미제작 / #59·#60 검증 완료 / 3차분 소재(#61~90) 필요",
+          "status": "08:30 예정",
           "tone": "soon",
           "links": [
             {
-              "label": "크라카토아",
-              "href": "https://youtube.com/shorts/JxQ63MLDZrM"
+              "label": "신 #57",
+              "href": "https://youtube.com/shorts/NTYBmpv6KJA"
             },
             {
-              "label": "차고스 제도",
-              "href": "https://youtube.com/shorts/1ixKaDh48x8"
+              "label": "신 #56",
+              "href": "https://youtube.com/shorts/StprAs8zXWY"
             }
           ]
         },
         {
           "id": "v8",
-          "title": "Sign Says No (@SignSaysNo) EP08 공개 · EP09 오늘 공개",
-          "meta": "EP01~08 공개·댓글고정 완료(PT-263) · EP09 오늘 21:00 공개 및 21:11 댓글고정 예약 · EP10 대본 전달",
-          "status": "오늘 공개",
-          "tone": "soon",
+          "title": "Sign Says No (@SignSaysNo) EP09 공개·댓글고정 완료",
+          "meta": "EP01~09 공개·고정 완료(PT-273) · EP10(NO BLINKING) 원본 대기",
+          "status": "EP10 대기",
+          "tone": "done",
           "links": [
             {
-              "label": "EP08",
-              "href": "https://www.youtube.com/shorts/gGRB_atQ05o"
+              "label": "EP09",
+              "href": "https://www.youtube.com/shorts/qSAKcOy0BCc"
             },
             {
               "label": "채널",
@@ -108,7 +108,7 @@
         {
           "id": "b3",
           "title": "피클 미니앱 스튜디오 5종 & 로또 자동구매",
-          "meta": "로또 6/45 제1256회 구매(잔여 10,000원, 다음 12/30 10:00) · 소셜 트렌드(v4, 오늘 무료 수집 진행 중) · 한 줄 발표(v7) · 프로젝트·대화 보드 · Minute Borders 스튜디오",
+          "meta": "로또 6/45 제1256회 구매(잔여 10,000원, 내일 12/30 10:00) · 소셜 트렌드(v4, 오늘 무료 수집 진행 중) · 한 줄 발표(v7) · 프로젝트·대화 보드 · Minute Borders 스튜디오",
           "status": "가동 중",
           "tone": "auto"
         },
@@ -125,50 +125,57 @@
       "id": "life",
       "emoji": "📦",
       "title": "구독·계정·노션",
-      "subtitle": "메일 · 구독 · 회고 · 노션",
+      "subtitle": "보안 · 구독 · 노션 · 보험",
       "category": "life",
       "items": [
         {
-          "id": "l14",
-          "title": "주간 자가회고 개선안 A·B·C 승인 대기 (PT-264)",
-          "meta": "최근 7일 성공률 94.5%·되돌림률 1.8% · 경품 grep·지도 자막 재게시 명문화·완료된 1회성 루틴 8개 삭제 여부 결정 대기",
-          "status": "승인 대기",
+          "id": "l15",
+          "title": "Google 새 기기 로그인 보안 알림 (2건)",
+          "meta": "12/29 07:13 Linux 새 로그인 · 12/28 07:54 SM-S948N 새 로그인 — 본인 접속 여부 확인 필요",
+          "status": "확인 필요",
           "tone": "soon"
         },
         {
           "id": "l13",
           "title": "Google 부계정 보안 경고 · 복구 이메일 요청",
-          "meta": "12/25 복구 전화번호 변경 보안 경고 확인 대기 · 복구 이메일 요청 12/31 만료 · 밤사이 신규 중요 메일 없음",
+          "meta": "12/25 복구 전화번호 변경 보안 경고 확인 대기 · 복구 이메일 요청 12/31 만료",
           "status": "12/31 만료",
           "tone": "soon"
         },
         {
+          "id": "l16",
+          "title": "Google AI Studio 선결제 안내 (paused)",
+          "meta": "12/28 Gemini API 서비스 paused 상태 · 선결제(Prepay) 여부 결정 대기",
+          "status": "결정 대기",
+          "tone": "wait"
+        },
+        {
+          "id": "l17",
+          "title": "대장용종 제거 보험금 청구 확인",
+          "meta": "세부내역서·수술확인서·병리 결과지·증권 특약 사진 주시면 실손·수술비 청구 가능 항목 검토",
+          "status": "서류 대기",
+          "tone": "wait"
+        },
+        {
+          "id": "l14",
+          "title": "주간 자가회고 개선안 A·B·C 반영 완료",
+          "meta": "12/28 승인 반영 — 경품 grep·지도 자막 재게시 명문화·완료 1회성 루틴 8개 삭제(활성 8개·paused 3개·불일치 0)",
+          "status": "반영 완료",
+          "tone": "done"
+        },
+        {
           "id": "l5",
-          "title": "노션 AI 자료 창고 검수 (PT-265)",
-          "meta": "222행 전수(신규 0·빈 클립 0·필수 속성 빈 칸 0행) · 보드 273건 대조 · 중복 6쌍·인라인 표 77개 직접 정리 대기",
+          "title": "노션 AI 자료 창고 검수 (PT-274)",
+          "meta": "222행 전수(신규 0·빈 클립 0) · 보드 283행(PT-266~273 완료) · 중복 6쌍·무제목 인라인 표 77개 직접 정리 대기",
           "status": "검수 완료",
           "tone": "done"
         },
         {
           "id": "l7",
           "title": "유료 구독 지출 한눈에",
-          "meta": "ChatGPT Plus(12/23 ₩29,000 실청구·유지/해지 결정 대기) · TVING(12/22 취소 후 재청구 없음) · Claude Pro(월 ₩30,000, 12/19 갱신) · ElevenLabs Starter(월 $6.60)",
+          "meta": "ChatGPT Plus(12/23 ₩29,000 실청구·유지/해지 결정 대기) · TVING(12/22 취소 후 재청구 없음) · Claude Pro(월 ₩30,000) · ElevenLabs Starter(월 $6.60)",
           "status": "결정 대기",
           "tone": "soon"
-        },
-        {
-          "id": "l12",
-          "title": "Monid 공동창업자(Feiyou) 메일 (12/23)",
-          "meta": "2차 메일 도착 — 처음 써본 이유 30초 질문 · 답장 여부 결정 대기",
-          "status": "답장 대기",
-          "tone": "wait"
-        },
-        {
-          "id": "l9",
-          "title": "SheerID 학생 인증 최종 반려",
-          "meta": "12/20 15:24 최대 확인 시도 횟수 도달로 반려 종료",
-          "status": "반려 종료",
-          "tone": "hold"
         },
         {
           "id": "l8",
@@ -196,22 +203,22 @@
         {
           "id": "i4",
           "title": "유튜브 채널 성과 한눈에",
-          "meta": "Minute Borders 74편(#55·#56 공개) / BiteQuest 100 01~11·14편 공개 / Sign Says No EP01~08 공개(EP09 오늘 21:00)",
+          "meta": "Minute Borders 75편(음성 교체 14편 완료) / BiteQuest 100 01~11·14편 공개 / Sign Says No EP01~09 공개",
           "status": "성장 중",
           "tone": "done"
         },
         {
           "id": "i1",
           "title": "경품 설문 자동 응모",
-          "meta": "매일 08:10 자동 실행(12/27 신규 9건·HTTP 증빙 PT-260) · 오늘 08:10 회차 예정",
+          "meta": "매일 08:10 자동 실행(12/28 신규 14건·중복 0·PNG 14장 PT-267) · 오늘 08:10 회차 예정",
           "status": "자동 실행",
           "tone": "auto"
         },
         {
           "id": "i2",
           "title": "직접 참여·연말 마감 대기",
-          "meta": "고향사랑기부제(12/31 연말 마감) · 오늘밤 서울은(12/31 마감) · 2028 G20 인천 유치 서명(발표 2027-01-08)",
-          "status": "12/31 마감",
+          "meta": "고향사랑기부제(12/31 마감 · 이틀 남음) · 오늘밤 서울은(12/31 마감) · 2028 G20 인천 유치 서명(발표 2027-01-08)",
+          "status": "D-2",
           "tone": "soon"
         },
         {
